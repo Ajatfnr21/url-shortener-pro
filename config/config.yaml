@@ -1,0 +1,26 @@
+# Url Shortener Pro Configuration
+
+app:
+  name: "Url Shortener Pro"
+  version: "2.0.0"
+  debug: false
+
+features:
+  - URL shortening
+  - Analytics
+  - QR codes
+  - Custom domains
+
+tech_stack:
+  - Redis
+  - PostgreSQL
+  - FastAPI
+
+server:
+  host: "0.0.0.0"
+  port: 8000
+  workers: 4
+
+logging:
+  level: INFO
+  format: "%(asctime)s | %(levelname)s | %(message)s"
